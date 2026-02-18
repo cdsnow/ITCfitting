@@ -1,4 +1,4 @@
-# ITC Fitting (Fig S17)
+# ITC Fitting
 
 Fitting of ITC (Isothermal Titration Calorimetry) integrated-heat data for UBX
 and EVE experiments to a Wiseman isotherm (1:1 binding model) to recover
