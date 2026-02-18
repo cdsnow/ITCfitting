@@ -1,0 +1,31 @@
+ITC Fitting Results for source_data/itx_eve_r1.csv
+================================================
+
+Input Parameters:
+  [Macromolecule]: 20.0 uM
+  Assumed Temperature: 298.15 K (WARNING: confirm experimental T)
+
+Fitted Parameters (error = sqrt of covariance diagonal):
+  Stoichiometry (N):  0.874 +/- 0.130
+  c-value (Ka*[M]):   2.3 +/- 2.0   (NOTE: traditional Wiseman c = n*Ka*[M] = 2.0)
+  Enthalpy (DeltaH):  -104.35 +/- 48.35 kJ/mol
+  Offset:             18.21 +/- 13.40 kJ/mol
+
+Derived Thermodynamics (error = full covariance propagation):
+  Ka:       1.165e+05 M^-1
+  Kd:       8.59 +/- 7.31 uM  (85.1% relative)
+  DeltaG:   -28.92 +/- 2.11 kJ/mol
+  DeltaH:   -104.35 +/- 48.35 kJ/mol
+  -T*DeltaS: 75.44 +/- 50.45 kJ/mol
+  DeltaS:   -253.0 +/- 169.2 J/(mol*K)
+
+Bootstrap Analysis (1000 trials, 1000 succeeded):
+------------------------------------------------
+Parameter          | Covariance Error | Bootstrap StdDev
+-------------------|------------------|-----------------
+N                  | 0.1295           | 0.0764
+c-value            | 2.0             | 1.5
+Delta H (kJ/mol)   | 48.35             | 20.93
+Kd (uM)            | 7.31             | 2.94
+Delta G (kJ/mol)   | 2.11             | 1.04
+-T Delta S (kJ/mol)| 50.45             | 21.92
